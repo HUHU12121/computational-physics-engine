@@ -1,0 +1,7 @@
+*.obj
+*.exe
+orbit
+test_gravity
+orbit.csv
+__pycache__/
+.venv/
